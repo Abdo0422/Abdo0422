@@ -1,13 +1,179 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" role="img" aria-label="Abderrahmane Loubachi, développeur full-stack. Du dossier vide au produit livré." xmlns:c2pa="http://c2pa.org/manifest">
-<style>.s{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,Consolas,monospace;font-size:17px}.r{animation:a 9s infinite both}@keyframes a{0%{opacity:0;transform:translateX(-10px)}6%,92%{opacity:1;transform:none}100%{opacity:0}}@media(prefers-reduced-motion:reduce){.r{animation:none}}</style>
-<rect width="900" height="260" rx="16" fill="#1b2147"/>
-<text class="s" x="44" y="100" font-size="40" font-weight="700" fill="#fff">Abderrahmane</text>
-<text class="s" x="44" y="146" font-size="40" font-weight="700" fill="#fff">Loubachi</text>
-<text class="s" x="44" y="190" font-size="18" fill="#c5cdf0">Développeur full-stack à Casablanca</text>
-<rect x="540" y="34" width="320" height="192" rx="10" fill="#262e5e"/>
-<g class="r" style="animation-delay:0.0s"><text class="m" x="566" y="70" fill="#94a3c4">mon-idee/</text></g>
-<g class="r" style="animation-delay:0.8s"><text class="m" x="592" y="103" fill="#e8edff">api/  Express, Laravel</text></g>
-<g class="r" style="animation-delay:1.6s"><text class="m" x="592" y="136" fill="#e8edff">web/  React</text></g>
-<g class="r" style="animation-delay:2.4000000000000004s"><text class="m" x="592" y="169" fill="#e8edff">tests et finitions</text></g>
-<g class="r" style="animation-delay:3.2s"><text class="m" x="566" y="202" fill="#ffc857">livré</text></g>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiOGViNGI3Zi1iMjJlLTQ5OGItOGFiMC1mODQ2MTg2ZmFlNmQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLQA1tse6NWVJxlnZsNNJmoAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyNjFmNzBkZC1iY2I0LTRmMDQtYjU2Yi1jNWRhZTgyYmUxYTJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNommk8YDNGr9yNDFMSbTM67QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggr9vkuOypkwcM0TXzcJKWjz+DhZYSBxI4JizdBrXCNyOkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaO6kEehntag54x4qIQMOAnQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIM++j2EwfbtrNFpQKdZEvts/Z+hEuo3yykQbnmtOVFAfZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQYxZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmI4ZWI0YjdmLWIyMmUtNDk4Yi04YWIwLWY4NDYxODZmYWU2ZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjkxNWUwMjU1LTQ4YjItNGRhZi1iZGIzLTUxOGUwMDg3NzhlYnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCv2+S47KmTBwzRNfNwkpaPP4OFlhIHEjgmLN0GtcI3I6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggDnELxzef23zVtTKe5LnpXOd3L5hh5k7HNNTqxPjh5IuiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggfdgHRw7rXo8JayLkA6CwjOcn69szui8LZCgV7OYcT0F0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQPPn5e4fQHpHQzgBzFTmf5UCm/ug1uHfkI71Hr5fJ9cDkSr8nPq0QeL/mHKE1u56q5rH6Dn2HfaSBd3EkfnOjEQ=</c2pa:manifest></metadata></svg>
+<svg id="bannerSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" class="w-full h-auto block" role="img" aria-label="Abderrahmane Loubachi, Développeur Full-Stack à Casablanca, Maroc">
+          <defs>
+            <!-- Background Gradients -->
+            <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#0d132b"/>
+              <stop offset="55%" stop-color="#151f45"/>
+              <stop offset="100%" stop-color="#0c152e"/>
+            </linearGradient>
+
+            <radialGradient id="glowCyan" cx="18%" cy="18%" r="52%">
+              <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/>
+              <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+            </radialGradient>
+
+            <radialGradient id="glowAmber" cx="88%" cy="85%" r="48%">
+              <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.16"/>
+              <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+            </radialGradient>
+
+            <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#1c2754" stop-opacity="0.92"/>
+              <stop offset="100%" stop-color="#121938" stop-opacity="0.96"/>
+            </linearGradient>
+
+            <linearGradient id="accentBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.7"/>
+              <stop offset="50%" stop-color="#818cf8" stop-opacity="0.55"/>
+              <stop offset="100%" stop-color="#fbbf24" stop-opacity="0.65"/>
+            </linearGradient>
+
+            <!-- Fine Grid + Dot Pattern -->
+            <pattern id="techGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+              <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#94a3b8" stroke-opacity="0.07" stroke-width="1"/>
+              <circle cx="0" cy="0" r="1" fill="#cbd5e1" fill-opacity="0.16"/>
+            </pattern>
+
+            <clipPath id="bannerClip">
+              <rect x="0" y="0" width="900" height="280" rx="18"/>
+            </clipPath>
+          </defs>
+
+          <style>
+            .ui-sans { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+            .ui-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+            .enter {
+              opacity: 0;
+              transform: translateY(10px);
+              animation: bannerEnter 650ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+            }
+            .row-enter {
+              opacity: 0;
+              transform: translateX(-8px);
+              animation: rowSlide 520ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+            }
+            .d1 { animation-delay: 60ms; }
+            .d2 { animation-delay: 140ms; }
+            .d3 { animation-delay: 220ms; }
+            .d4 { animation-delay: 300ms; }
+            .r1 { animation-delay: 260ms; }
+            .r2 { animation-delay: 360ms; }
+            .r3 { animation-delay: 460ms; }
+            .r4 { animation-delay: 560ms; }
+            .r5 { animation-delay: 660ms; }
+
+            .pulse-dot {
+              transform-origin: center;
+              animation: dotPulse 2.4s ease-in-out infinite;
+            }
+
+            @keyframes bannerEnter {
+              to { opacity: 1; transform: translateY(0); }
+            }
+            @keyframes rowSlide {
+              to { opacity: 1; transform: translateX(0); }
+            }
+            @keyframes dotPulse {
+              0%, 100% { opacity: 1; transform: scale(1); }
+              50% { opacity: 0.45; transform: scale(1.25); }
+            }
+
+            @media (prefers-reduced-motion: reduce) {
+              .enter, .row-enter { opacity: 1; transform: none; animation: none; }
+              .pulse-dot { animation: none; }
+            }
+          </style>
+
+          <!-- Clipped Banner Canvas -->
+          <g clip-path="url(#bannerClip)">
+            <rect width="900" height="280" fill="url(#bgGrad)"/>
+            <rect width="900" height="280" fill="url(#techGrid)"/>
+            <rect width="900" height="280" fill="url(#glowCyan)"/>
+            <rect width="900" height="280" fill="url(#glowAmber)"/>
+
+            <!-- Top Accent Hairline -->
+            <rect x="0" y="0" width="900" height="3" fill="url(#accentBorder)"/>
+
+            <!-- Left Identity Column -->
+            <g class="enter d1">
+              <!-- Availability & Location Pill Badge -->
+              <rect x="40" y="32" width="268" height="28" rx="14" fill="#0f172a" fill-opacity="0.72" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+              <circle class="pulse-dot" cx="58" cy="46" r="4.5" fill="#34d399"/>
+              <text x="72" y="50.5" class="ui-sans" font-size="12" font-weight="600" fill="#e2e8f0" letter-spacing="0.02em">
+                Disponible · Casablanca, Maroc
+              </text>
+            </g>
+
+            <g class="enter d2">
+              <text x="40" y="106" class="ui-sans" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="-0.03em">
+                Abderrahmane Loubachi
+              </text>
+              <text x="40" y="140" class="ui-sans" font-size="18" font-weight="600" fill="#7dd3fc">
+                Développeur Full-Stack
+              </text>
+            </g>
+
+            <g class="enter d3">
+              <text x="40" y="174" class="ui-sans" font-size="13.5" fill="#cbd5e1">
+                Applications web robustes, APIs sécurisées &amp; interfaces soignées.
+              </text>
+              <text x="40" y="196" class="ui-sans" font-size="12.5" fill="#94a3b8">
+                Licence Pro J2EE &amp; Mobile · Freelance &amp; Produit
+              </text>
+            </g>
+
+            <!-- Compact Highlight Chips -->
+            <g class="enter d4">
+              <rect x="40" y="218" width="128" height="26" rx="7" fill="#1e293b" stroke="#334155"/>
+              <text x="104" y="235" text-anchor="middle" class="ui-mono" font-size="11" fill="#e2e8f0">JWT · RBAC · Locks</text>
+
+              <rect x="178" y="218" width="152" height="26" rx="7" fill="#1e293b" stroke="#334155"/>
+              <text x="254" y="235" text-anchor="middle" class="ui-mono" font-size="11" fill="#fde68a">Deep Learning · 2026</text>
+            </g>
+
+            <!-- Right Architecture / Terminal Card -->
+            <g class="enter d2">
+              <rect x="496" y="26" width="368" height="228" rx="14" fill="url(#cardGrad)" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="1"/>
+
+              <!-- Terminal Top Bar -->
+              <rect x="496" y="26" width="368" height="34" rx="14" fill="#0f172a" fill-opacity="0.65"/>
+              <rect x="496" y="46" width="368" height="14" fill="#0f172a" fill-opacity="0.65"/>
+              <circle cx="516" cy="43" r="4.5" fill="#fb7185"/>
+              <circle cx="532" cy="43" r="4.5" fill="#fbbf24"/>
+              <circle cx="548" cy="43" r="4.5" fill="#34d399"/>
+              <text x="568" y="47" class="ui-mono" font-size="11.5" fill="#94a3b8">stack.architecture.yml</text>
+
+              <!-- Structured Stack Rows -->
+              <g class="row-enter r1">
+                <text x="516" y="86" class="ui-mono" font-size="11.5" font-weight="700" fill="#38bdf8">FRONTEND</text>
+                <text x="614" y="86" class="ui-mono" font-size="11.5" fill="#f1f5f9">React · TS · Next.js · Angular 14</text>
+              </g>
+
+              <g class="row-enter r2">
+                <text x="516" y="118" class="ui-mono" font-size="11.5" font-weight="700" fill="#a78bfa">BACKEND</text>
+                <text x="614" y="118" class="ui-mono" font-size="11.5" fill="#f1f5f9">Node · Express · Laravel · Symfony</text>
+              </g>
+
+              <g class="row-enter r3">
+                <text x="516" y="150" class="ui-mono" font-size="11.5" font-weight="700" fill="#34d399">DATA/CACHE</text>
+                <text x="614" y="150" class="ui-mono" font-size="11.5" fill="#f1f5f9">MySQL 8 · Redis · MongoDB</text>
+              </g>
+
+              <g class="row-enter r4">
+                <text x="516" y="182" class="ui-mono" font-size="11.5" font-weight="700" fill="#fbbf24">SEC/OPS</text>
+                <text x="614" y="182" class="ui-mono" font-size="11.5" fill="#f1f5f9">JWT · RBAC · Concurrence · Git</text>
+              </g>
+
+              <line x1="516" y1="201" x2="844" y2="201" stroke="#94a3b8" stroke-opacity="0.16"/>
+
+              <g class="row-enter r5">
+                <text x="516" y="228" class="ui-mono" font-size="11.5" font-weight="700" fill="#f472b6">AI / CERT</text>
+                <text x="614" y="228" class="ui-mono" font-size="11.5" fill="#fde68a">Deep Learning (Cursa, 2026)</text>
+              </g>
+            </g>
+
+            <!-- Outer Subtle Frame -->
+            <rect x="0.5" y="0.5" width="899" height="279" rx="17.5" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
+          </g>
+        </svg>
