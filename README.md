@@ -1,4 +1,8 @@
-![Abderrahmane Loubachi, développeur full-stack à Casablanca](header.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg#gh-dark-mode-only">
+  <source media="(prefers-color-scheme: light)" srcset="./header-light.svg#gh-light-mode-only">
+  <img alt="Abderrahmane Loubachi, développeur full-stack à Casablanca" src="./header-light.svg#gh-light-mode-only">
+</picture>
 
 ## Je conçois et développe des applications web.
 
