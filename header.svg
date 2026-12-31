@@ -1,179 +1,99 @@
-<svg id="bannerSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" class="w-full h-auto block" role="img" aria-label="Abderrahmane Loubachi, Développeur Full-Stack à Casablanca, Maroc">
-          <defs>
-            <!-- Background Gradients -->
-            <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#0d132b"/>
-              <stop offset="55%" stop-color="#151f45"/>
-              <stop offset="100%" stop-color="#0c152e"/>
-            </linearGradient>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 304" width="900" role="img" aria-label="Abderrahmane Loubachi, développeur full-stack à Casablanca">
+  <defs>
+    <linearGradient id="paperBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2f6fb" />
+      <stop offset="55%" stop-color="#e5eef8" />
+      <stop offset="100%" stop-color="#d6e4f3" />
+    </linearGradient>
+    <linearGradient id="inkBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#192944" />
+      <stop offset="100%" stop-color="#101b30" />
+    </linearGradient>
+    <pattern id="grainBlue" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="4" r="0.8" fill="#3a5c8a" opacity="0.12" />
+      <circle cx="13" cy="12" r="0.7" fill="#3a5c8a" opacity="0.09" />
+    </pattern>
+    <clipPath id="noteClipBlue">
+      <rect x="524" y="34" width="332" height="236" rx="18" />
+    </clipPath>
+  </defs>
 
-            <radialGradient id="glowCyan" cx="18%" cy="18%" r="52%">
-              <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/>
-              <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
-            </radialGradient>
+  <style>
+    .serif { font-family: Georgia, "Times New Roman", serif; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .line { animation: settle 8.5s ease-out infinite both; }
+    @keyframes settle {
+      0% { opacity: 0; transform: translateY(5px); }
+      10%, 92% { opacity: 1; transform: none; }
+      100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .line { animation: none; opacity: 1; }
+    }
+  </style>
 
-            <radialGradient id="glowAmber" cx="88%" cy="85%" r="48%">
-              <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.16"/>
-              <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
-            </radialGradient>
+  
+  <rect width="900" height="304" rx="22" fill="url(#paperBlue)" />
+  <rect width="900" height="304" rx="22" fill="url(#grainBlue)" />
+  <rect x="1" y="1" width="898" height="302" rx="21" fill="none" stroke="#9db6d4" stroke-opacity="0.6" />
 
-            <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" stop-color="#1c2754" stop-opacity="0.92"/>
-              <stop offset="100%" stop-color="#121938" stop-opacity="0.96"/>
-            </linearGradient>
+  
+  <circle cx="468" cy="54" r="54" fill="#3b78b8" opacity="0.14" />
+  <circle cx="486" cy="252" r="40" fill="#6396c4" opacity="0.16" />
 
-            <linearGradient id="accentBorder" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.7"/>
-              <stop offset="50%" stop-color="#818cf8" stop-opacity="0.55"/>
-              <stop offset="100%" stop-color="#fbbf24" stop-opacity="0.65"/>
-            </linearGradient>
+  
+  <text class="sans" x="48" y="64" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#2f5d8c">CASABLANCA · STUDIO PERSO</text>
 
-            <!-- Fine Grid + Dot Pattern -->
-            <pattern id="techGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-              <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#94a3b8" stroke-opacity="0.07" stroke-width="1"/>
-              <circle cx="0" cy="0" r="1" fill="#cbd5e1" fill-opacity="0.16"/>
-            </pattern>
+  <text class="serif" x="48" y="118" font-size="44" font-weight="400" letter-spacing="-0.8" fill="#122138">Abderrahmane</text>
+  <text class="serif" x="48" y="166" font-size="44" font-style="italic" font-weight="400" letter-spacing="-0.8" fill="#122138">Loubachi</text>
 
-            <clipPath id="bannerClip">
-              <rect x="0" y="0" width="900" height="280" rx="18"/>
-            </clipPath>
-          </defs>
+  <text class="sans" x="48" y="204" font-size="14.5" fill="#364d6b">Je fais du web, sans prise de tête.</text>
 
-          <style>
-            .ui-sans { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-            .ui-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  
+  <g transform="translate(48, 224)">
+    <rect x="0" y="0" width="126" height="28" rx="14" fill="#dce7f4" stroke="#9fb8d6" />
+    <text class="sans" x="63" y="18.5" text-anchor="middle" font-size="11.8" font-weight="500" fill="#162944">React · Next · TS</text>
 
-            .enter {
-              opacity: 0;
-              transform: translateY(10px);
-              animation: bannerEnter 650ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
-            }
-            .row-enter {
-              opacity: 0;
-              transform: translateX(-8px);
-              animation: rowSlide 520ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
-            }
-            .d1 { animation-delay: 60ms; }
-            .d2 { animation-delay: 140ms; }
-            .d3 { animation-delay: 220ms; }
-            .d4 { animation-delay: 300ms; }
-            .r1 { animation-delay: 260ms; }
-            .r2 { animation-delay: 360ms; }
-            .r3 { animation-delay: 460ms; }
-            .r4 { animation-delay: 560ms; }
-            .r5 { animation-delay: 660ms; }
+    <rect x="136" y="0" width="178" height="28" rx="14" fill="#dce7f4" stroke="#9fb8d6" />
+    <text class="sans" x="225" y="18.5" text-anchor="middle" font-size="11.8" font-weight="500" fill="#162944">Laravel · Symfony · Node</text>
 
-            .pulse-dot {
-              transform-origin: center;
-              animation: dotPulse 2.4s ease-in-out infinite;
-            }
+    <rect x="324" y="0" width="102" height="28" rx="14" fill="#2f6fb3" fill-opacity="0.14" stroke="#2f6fb3" stroke-opacity="0.45" />
+    <text class="sans" x="375" y="18.5" text-anchor="middle" font-size="11.8" font-weight="600" fill="#1e538c">DL · 2026</text>
+  </g>
 
-            @keyframes bannerEnter {
-              to { opacity: 1; transform: translateY(0); }
-            }
-            @keyframes rowSlide {
-              to { opacity: 1; transform: translateX(0); }
-            }
-            @keyframes dotPulse {
-              0%, 100% { opacity: 1; transform: scale(1); }
-              50% { opacity: 0.45; transform: scale(1.25); }
-            }
+  
+  <rect x="524" y="34" width="332" height="236" rx="18" fill="url(#inkBlue)" />
+  <rect x="524.75" y="34.75" width="330.5" height="234.5" rx="17.25" fill="none" stroke="#a9c8ed" stroke-opacity="0.16" />
 
-            @media (prefers-reduced-motion: reduce) {
-              .enter, .row-enter { opacity: 1; transform: none; animation: none; }
-              .pulse-dot { animation: none; }
-            }
-          </style>
+  <g clip-path="url(#noteClipBlue)">
+    <text class="serif" x="550" y="68" font-size="14" font-style="italic" fill="#cfe0f5">carnet bref</text>
+    <line x1="550" y1="82" x2="830" y2="82" stroke="#b9d3f2" stroke-opacity="0.16" />
 
-          <!-- Clipped Banner Canvas -->
-          <g clip-path="url(#bannerClip)">
-            <rect width="900" height="280" fill="url(#bgGrad)"/>
-            <rect width="900" height="280" fill="url(#techGrid)"/>
-            <rect width="900" height="280" fill="url(#glowCyan)"/>
-            <rect width="900" height="280" fill="url(#glowAmber)"/>
+    <g class="line" style="animation-delay:0.0s">
+      <text class="mono" x="550" y="110" font-size="12.5" fill="#7ab2eb">ui</text>
+      <text class="sans" x="606" y="110" font-size="13.5" fill="#eef4fc">React, Angular 14, Vite, Tailwind</text>
+    </g>
 
-            <!-- Top Accent Hairline -->
-            <rect x="0" y="0" width="900" height="3" fill="url(#accentBorder)"/>
+    <g class="line" style="animation-delay:0.55s">
+      <text class="mono" x="550" y="138" font-size="12.5" fill="#7ab2eb">api</text>
+      <text class="sans" x="606" y="138" font-size="13.5" fill="#eef4fc">Express, Laravel, PHP 8, Symfony</text>
+    </g>
 
-            <!-- Left Identity Column -->
-            <g class="enter d1">
-              <!-- Availability & Location Pill Badge -->
-              <rect x="40" y="32" width="268" height="28" rx="14" fill="#0f172a" fill-opacity="0.72" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
-              <circle class="pulse-dot" cx="58" cy="46" r="4.5" fill="#34d399"/>
-              <text x="72" y="50.5" class="ui-sans" font-size="12" font-weight="600" fill="#e2e8f0" letter-spacing="0.02em">
-                Disponible · Casablanca, Maroc
-              </text>
-            </g>
+    <g class="line" style="animation-delay:1.1s">
+      <text class="mono" x="550" y="166" font-size="12.5" fill="#7ab2eb">data</text>
+      <text class="sans" x="606" y="166" font-size="13.5" fill="#eef4fc">MySQL 8, Redis, MongoDB</text>
+    </g>
 
-            <g class="enter d2">
-              <text x="40" y="106" class="ui-sans" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="-0.03em">
-                Abderrahmane Loubachi
-              </text>
-              <text x="40" y="140" class="ui-sans" font-size="18" font-weight="600" fill="#7dd3fc">
-                Développeur Full-Stack
-              </text>
-            </g>
+    <g class="line" style="animation-delay:1.65s">
+      <text class="mono" x="550" y="194" font-size="12.5" fill="#7ab2eb">fond</text>
+      <text class="sans" x="606" y="194" font-size="13.5" fill="#eef4fc">JWT, rôles, locks, Figma, Scrum</text>
+    </g>
 
-            <g class="enter d3">
-              <text x="40" y="174" class="ui-sans" font-size="13.5" fill="#cbd5e1">
-                Applications web robustes, APIs sécurisées &amp; interfaces soignées.
-              </text>
-              <text x="40" y="196" class="ui-sans" font-size="12.5" fill="#94a3b8">
-                Licence Pro J2EE &amp; Mobile · Freelance &amp; Produit
-              </text>
-            </g>
+    <line x1="550" y1="214" x2="830" y2="214" stroke="#b9d3f2" stroke-opacity="0.16" />
 
-            <!-- Compact Highlight Chips -->
-            <g class="enter d4">
-              <rect x="40" y="218" width="128" height="26" rx="7" fill="#1e293b" stroke="#334155"/>
-              <text x="104" y="235" text-anchor="middle" class="ui-mono" font-size="11" fill="#e2e8f0">JWT · RBAC · Locks</text>
-
-              <rect x="178" y="218" width="152" height="26" rx="7" fill="#1e293b" stroke="#334155"/>
-              <text x="254" y="235" text-anchor="middle" class="ui-mono" font-size="11" fill="#fde68a">Deep Learning · 2026</text>
-            </g>
-
-            <!-- Right Architecture / Terminal Card -->
-            <g class="enter d2">
-              <rect x="496" y="26" width="368" height="228" rx="14" fill="url(#cardGrad)" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="1"/>
-
-              <!-- Terminal Top Bar -->
-              <rect x="496" y="26" width="368" height="34" rx="14" fill="#0f172a" fill-opacity="0.65"/>
-              <rect x="496" y="46" width="368" height="14" fill="#0f172a" fill-opacity="0.65"/>
-              <circle cx="516" cy="43" r="4.5" fill="#fb7185"/>
-              <circle cx="532" cy="43" r="4.5" fill="#fbbf24"/>
-              <circle cx="548" cy="43" r="4.5" fill="#34d399"/>
-              <text x="568" y="47" class="ui-mono" font-size="11.5" fill="#94a3b8">stack.architecture.yml</text>
-
-              <!-- Structured Stack Rows -->
-              <g class="row-enter r1">
-                <text x="516" y="86" class="ui-mono" font-size="11.5" font-weight="700" fill="#38bdf8">FRONTEND</text>
-                <text x="614" y="86" class="ui-mono" font-size="11.5" fill="#f1f5f9">React · TS · Next.js · Angular 14</text>
-              </g>
-
-              <g class="row-enter r2">
-                <text x="516" y="118" class="ui-mono" font-size="11.5" font-weight="700" fill="#a78bfa">BACKEND</text>
-                <text x="614" y="118" class="ui-mono" font-size="11.5" fill="#f1f5f9">Node · Express · Laravel · Symfony</text>
-              </g>
-
-              <g class="row-enter r3">
-                <text x="516" y="150" class="ui-mono" font-size="11.5" font-weight="700" fill="#34d399">DATA/CACHE</text>
-                <text x="614" y="150" class="ui-mono" font-size="11.5" fill="#f1f5f9">MySQL 8 · Redis · MongoDB</text>
-              </g>
-
-              <g class="row-enter r4">
-                <text x="516" y="182" class="ui-mono" font-size="11.5" font-weight="700" fill="#fbbf24">SEC/OPS</text>
-                <text x="614" y="182" class="ui-mono" font-size="11.5" fill="#f1f5f9">JWT · RBAC · Concurrence · Git</text>
-              </g>
-
-              <line x1="516" y1="201" x2="844" y2="201" stroke="#94a3b8" stroke-opacity="0.16"/>
-
-              <g class="row-enter r5">
-                <text x="516" y="228" class="ui-mono" font-size="11.5" font-weight="700" fill="#f472b6">AI / CERT</text>
-                <text x="614" y="228" class="ui-mono" font-size="11.5" fill="#fde68a">Deep Learning (Cursa, 2026)</text>
-              </g>
-            </g>
-
-            <!-- Outer Subtle Frame -->
-            <rect x="0.5" y="0.5" width="899" height="279" rx="17.5" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
-          </g>
-        </svg>
+    <g class="line" style="animation-delay:2.2s">
+      <text class="serif" x="550" y="242" font-size="14.5" font-style="italic" fill="#a8d0fa">passion : livrer propre, bref.</text>
+    </g>
+  </g>
+</svg>
