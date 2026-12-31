@@ -2,11 +2,11 @@
 
 ## Je conçois et développe des applications web.
 
-Développeur full-stack à Casablanca (2 ans d'expérience sur projets concrets, Licence Professionnelle J2EE & Applications Mobiles).
+Bref, je suis développeur full-stack à Casablanca et ma passion, c'est de transformer une idée brute en produit fiable, rapide et utile.
 
 - **Front-end :** React, TypeScript, Next.js, Angular 14, Vite, Tailwind CSS
 - **Back-end :** Node.js, Express, Laravel, PHP 8, Symfony
-- **Bases de données & cache :** MySQL 8, Redis, MongoDB, JSON
+- **Données & cache :** MySQL 8, Redis, MongoDB, JSON
 - **API, sécurité & qualité :** REST, JWT, RBAC, chiffrement, concurrence, SEO, accessibilité, performance
 - **Outils & IA :** Figma, Git, Agile (Scrum), déploiement · Certifié Deep Learning (Cursa, 2026)
 
