@@ -33,16 +33,13 @@
     }
   </style>
 
-  
   <rect width="900" height="304" rx="22" fill="url(#paperBlue)" />
   <rect width="900" height="304" rx="22" fill="url(#grainBlue)" />
   <rect x="1" y="1" width="898" height="302" rx="21" fill="none" stroke="#9db6d4" stroke-opacity="0.6" />
 
-  
   <circle cx="468" cy="54" r="54" fill="#3b78b8" opacity="0.14" />
   <circle cx="486" cy="252" r="40" fill="#6396c4" opacity="0.16" />
 
-  
   <text class="sans" x="48" y="64" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#2f5d8c">CASABLANCA · STUDIO PERSO</text>
 
   <text class="serif" x="48" y="118" font-size="44" font-weight="400" letter-spacing="-0.8" fill="#122138">Abderrahmane</text>
@@ -50,7 +47,6 @@
 
   <text class="sans" x="48" y="204" font-size="14.5" fill="#364d6b">Je fais du web, sans prise de tête.</text>
 
-  
   <g transform="translate(48, 224)">
     <rect x="0" y="0" width="126" height="28" rx="14" fill="#dce7f4" stroke="#9fb8d6" />
     <text class="sans" x="63" y="18.5" text-anchor="middle" font-size="11.8" font-weight="500" fill="#162944">React · Next · TS</text>
@@ -62,7 +58,6 @@
     <text class="sans" x="375" y="18.5" text-anchor="middle" font-size="11.8" font-weight="600" fill="#1e538c">DL · 2026</text>
   </g>
 
-  
   <rect x="524" y="34" width="332" height="236" rx="18" fill="url(#inkBlue)" />
   <rect x="524.75" y="34.75" width="330.5" height="234.5" rx="17.25" fill="none" stroke="#a9c8ed" stroke-opacity="0.16" />
 
